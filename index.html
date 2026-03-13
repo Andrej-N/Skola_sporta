@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sani Škola Sporta i Rekreacije — Beograd</title>
+  <meta name="description" content="Profesionalno treniranje dece i žena u školici sporta i rekreacije Sani. Dečiji sport, fitness za žene, joga. Beograd.">
+  <meta property="og:title" content="Sani Škola Sporta i Rekreacije">
+  <meta property="og:description" content="Profesionalno treniranje dece i žena. Dečiji sport, fitness, joga u Beogradu.">
+  <meta property="og:type" content="website">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ====== NAVIGATION ====== -->
+  <nav class="nav" id="nav">
+    <div class="container nav__inner">
+      <a href="#hero" class="nav__logo" id="nav-logo">
+        <span>Sani</span> <span class="nav__logo-accent">Sport</span>
+      </a>
+
+      <div class="nav__overlay" id="nav-overlay"></div>
+
+      <div class="nav__menu" id="nav-menu">
+        <ul class="nav__links">
+          <li><a href="#hero" class="nav__link active" id="link-home">Početna</a></li>
+          <li><a href="#programi" class="nav__link" id="link-programs">Programi</a></li>
+          <li><a href="#o-nama" class="nav__link" id="link-about">O nama</a></li>
+          <li><a href="#zasto" class="nav__link" id="link-benefits">Zašto mi</a></li>
+          <li><a href="#kontakt" class="nav__link" id="link-contact">Kontakt</a></li>
+        </ul>
+        <a href="#kontakt" class="btn btn--outline nav__cta" id="nav-cta">Upišite se</a>
+      </div>
+
+      <button class="nav__hamburger" id="nav-hamburger" aria-label="Otvori meni">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ====== HERO ====== -->
+  <section class="hero" id="hero">
+    <div class="hero__bg">
+      <img src="assets/hero-bg.png" alt="Deca vežbaju u sali">
+    </div>
+    <div class="hero__overlay"></div>
+
+    <div class="hero__content">
+      <div class="hero__badge">Škola sporta i rekreacije</div>
+      <h1 class="hero__title">
+        Profesionalno treniranje<br>
+        <span>dece i žena</span>
+      </h1>
+      <p class="hero__subtitle">
+        Razvijamo motoričke sposobnosti kod dece i pomažemo ženama da poboljšaju
+        svoje držanje, kondiciju i opšte zdravlje — bez bola, lagano.
+      </p>
+      <div class="hero__actions">
+        <a href="#kontakt" class="btn btn--primary" id="hero-cta">Zakažite termin</a>
+        <a href="#programi" class="btn btn--outline" id="hero-programs">Pogledajte programe</a>
+      </div>
+    </div>
+
+    <div class="hero__scroll">
+      <div class="hero__scroll-icon"></div>
+    </div>
+  </section>
+
+  <!-- ====== PROGRAMS ====== -->
+  <section class="section section--alt" id="programi">
+    <div class="container">
+      <div class="section__header animate-on-scroll">
+        <span class="section__label">Naši programi</span>
+        <h2 class="section__title">Izaberite program za sebe ili vaše dete</h2>
+        <p class="section__subtitle">
+          Programi prilagođeni svim uzrastima i nivoima fizičke spreme,
+          uz stručno vođenje profesorke fizičke kulture.
+        </p>
+      </div>
+
+      <div class="programs__grid">
+        <!-- Card 1: Kids -->
+        <article class="program-card animate-on-scroll delay-1" id="program-kids">
+          <div class="program-card__image">
+            <img src="assets/program-kids.png" alt="Deca rade vežbe u sali">
+            <span class="program-card__tag">Uzrast 4–12</span>
+          </div>
+          <div class="program-card__body">
+            <div class="program-card__icon">🏃</div>
+            <h3 class="program-card__title">Dečiji sport</h3>
+            <p class="program-card__text">
+              Razvijamo koordinaciju, motoriku i ljubav prema sportu
+              kroz zabavne i strukturirane treninge za najmlađe.
+            </p>
+            <a href="#kontakt" class="program-card__link">Saznajte više →</a>
+          </div>
+        </article>
+
+        <!-- Card 2: Fitness -->
+        <article class="program-card animate-on-scroll delay-2" id="program-fitness">
+          <div class="program-card__image">
+            <img src="assets/program-fitness.png" alt="Žene rade fitness u sali">
+            <span class="program-card__tag">Male grupe</span>
+          </div>
+          <div class="program-card__body">
+            <div class="program-card__icon">💪</div>
+            <h3 class="program-card__title">Fitness za žene</h3>
+            <p class="program-card__text">
+              Rad u malim grupama fokusiran na snagu, držanje i kondiciju.
+              Prilagođen svakom nivou — od početnika do naprednih.
+            </p>
+            <a href="#kontakt" class="program-card__link">Saznajte više →</a>
+          </div>
+        </article>
+
+        <!-- Card 3: Yoga -->
+        <article class="program-card animate-on-scroll delay-3" id="program-yoga">
+          <div class="program-card__image">
+            <img src="assets/program-yoga.png" alt="Žene vežbaju jogu">
+            <span class="program-card__tag">Opuštanje</span>
+          </div>
+          <div class="program-card__body">
+            <div class="program-card__icon">🧘</div>
+            <h3 class="program-card__title">Joga</h3>
+            <p class="program-card__text">
+              Poboljšajte fleksibilnost, smanjite stres i ojačajte kičmu
+              kroz pažljivo vođene joga sesije.
+            </p>
+            <a href="#kontakt" class="program-card__link">Saznajte više →</a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== ABOUT ====== -->
+  <section class="section" id="o-nama">
+    <div class="container">
+      <div class="about__grid">
+        <div class="about__image-wrapper animate-on-scroll">
+          <div class="about__image">
+            <img src="assets/about.png" alt="Profesorka fizičke kulture">
+          </div>
+          <div class="about__accent-box">
+            <div class="about__accent-number">10+</div>
+            <div class="about__accent-text">godina iskustva</div>
+          </div>
+        </div>
+
+        <div class="about__content animate-on-scroll delay-2">
+          <span class="section__label">O nama</span>
+          <h2 class="about__tagline">
+            Stručnost, posvećenost i<br>individualni pristup
+          </h2>
+          <p class="about__text">
+            Škola sporta i rekreacije „Sani" pruža profesionalne treninge
+            za decu i žene u Beogradu. Vođeni od strane profesorke fizičke kulture
+            sa dugogodišnjim iskustvom, naši programi su dizajnirani da
+            postignu rezultate — bez bola, lagano.
+          </p>
+
+          <div class="about__features">
+            <div class="about__feature">
+              <div class="about__feature-icon">✓</div>
+              <div class="about__feature-text">Diplomirani stručnjaci</div>
+            </div>
+            <div class="about__feature">
+              <div class="about__feature-icon">✓</div>
+              <div class="about__feature-text">Male grupe (do 8 osoba)</div>
+            </div>
+            <div class="about__feature">
+              <div class="about__feature-icon">✓</div>
+              <div class="about__feature-text">Prilagođeni programi</div>
+            </div>
+            <div class="about__feature">
+              <div class="about__feature-icon">✓</div>
+              <div class="about__feature-text">Zdravlje kičme i držanje</div>
+            </div>
+          </div>
+
+          <a href="#kontakt" class="btn btn--primary" id="about-cta">Kontaktirajte nas</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== BENEFITS ====== -->
+  <section class="section section--alt" id="zasto">
+    <div class="container">
+      <div class="section__header animate-on-scroll">
+        <span class="section__label">Zašto Sani?</span>
+        <h2 class="section__title">Razlozi da izaberete nas</h2>
+        <p class="section__subtitle">
+          Posvećeni smo kvalitetu i rezultatima za svaku osobu koja nam dođe.
+        </p>
+      </div>
+
+      <div class="benefits__grid">
+        <div class="benefit-card animate-on-scroll delay-1" id="benefit-1">
+          <div class="benefit-card__icon">🎓</div>
+          <h3 class="benefit-card__title">Stručni kadar</h3>
+          <p class="benefit-card__text">Diplomirani profesori fizičke kulture sa iskustvom u radu sa svim uzrastima.</p>
+        </div>
+        <div class="benefit-card animate-on-scroll delay-2" id="benefit-2">
+          <div class="benefit-card__icon">👥</div>
+          <h3 class="benefit-card__title">Male grupe</h3>
+          <p class="benefit-card__text">Rad u grupama do 8 osoba garantuje individualnu pažnju za svakog polaznika.</p>
+        </div>
+        <div class="benefit-card animate-on-scroll delay-3" id="benefit-3">
+          <div class="benefit-card__icon">🎯</div>
+          <h3 class="benefit-card__title">Individualni pristup</h3>
+          <p class="benefit-card__text">Svaki program je prilagođen potrebama i mogućnostima polaznika.</p>
+        </div>
+        <div class="benefit-card animate-on-scroll delay-4" id="benefit-4">
+          <div class="benefit-card__icon">📈</div>
+          <h3 class="benefit-card__title">Vidljivi rezultati</h3>
+          <p class="benefit-card__text">Poboljšanje držanja, kondicije i motoričkih sposobnosti u kratkom roku.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== TESTIMONIALS ====== -->
+  <section class="section" id="utisci">
+    <div class="container">
+      <div class="section__header animate-on-scroll">
+        <span class="section__label">Utisci</span>
+        <h2 class="section__title">Šta kažu naši polaznici</h2>
+        <p class="section__subtitle">
+          Povratne informacije roditelja i članica naših programa.
+        </p>
+      </div>
+
+      <div class="testimonials__grid">
+        <div class="testimonial-card animate-on-scroll delay-1" id="testimonial-1">
+          <div class="testimonial-card__quote">"</div>
+          <div class="testimonial-card__stars">★★★★★</div>
+          <p class="testimonial-card__text">
+            „Moja ćerka obožava treninge! Za samo par meseci postala je mnogo
+            koordinisanija i sigurnija u sebe. Preporučujem svim roditeljima."
+          </p>
+          <div class="testimonial-card__author">
+            <div class="testimonial-card__avatar">M</div>
+            <div>
+              <div class="testimonial-card__name">Milica R.</div>
+              <div class="testimonial-card__role">Roditelj polaznika</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-card animate-on-scroll delay-2" id="testimonial-2">
+          <div class="testimonial-card__quote">"</div>
+          <div class="testimonial-card__stars">★★★★★</div>
+          <p class="testimonial-card__text">
+            „Posle godina sedenja za računarom, joga u Sani školi mi je promenila
+            život. Bolovi u leđima su skoro potpuno nestali."
+          </p>
+          <div class="testimonial-card__author">
+            <div class="testimonial-card__avatar">J</div>
+            <div>
+              <div class="testimonial-card__name">Jelena S.</div>
+              <div class="testimonial-card__role">Polaznica joge</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-card animate-on-scroll delay-3" id="testimonial-3">
+          <div class="testimonial-card__quote">"</div>
+          <div class="testimonial-card__stars">★★★★★</div>
+          <p class="testimonial-card__text">
+            „Profesionalan pristup, male grupe i odlična atmosfera. Fitness
+            treninzi su tačno ono što mi je trebalo da se ponovo osetim snažno."
+          </p>
+          <div class="testimonial-card__author">
+            <div class="testimonial-card__avatar">A</div>
+            <div>
+              <div class="testimonial-card__name">Ana M.</div>
+              <div class="testimonial-card__role">Polaznica fitnesa</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== CONTACT ====== -->
+  <section class="section section--alt" id="kontakt">
+    <div class="container">
+      <div class="section__header animate-on-scroll">
+        <span class="section__label">Kontakt</span>
+        <h2 class="section__title">Javite nam se</h2>
+        <p class="section__subtitle">
+          Imate pitanje ili želite da se prijavite? Kontaktirajte nas.
+        </p>
+      </div>
+
+      <div class="contact__grid">
+        <div class="contact__info animate-on-scroll">
+          <h3 class="contact__info-title">Kontakt informacije</h3>
+          <p class="contact__info-text">
+            Slobodno nas kontaktirajte putem telefona, emaila ili nas posetite
+            na društvenim mrežama. Rado ćemo odgovoriti na sva vaša pitanja.
+          </p>
+
+          <div class="contact__details">
+            <div class="contact__detail">
+              <div class="contact__detail-icon">📍</div>
+              <div>
+                <div class="contact__detail-label">Adresa</div>
+                <div class="contact__detail-value">Beograd, Srbija</div>
+              </div>
+            </div>
+            <div class="contact__detail">
+              <div class="contact__detail-icon">📞</div>
+              <div>
+                <div class="contact__detail-label">Telefon</div>
+                <div class="contact__detail-value">
+                  <a href="tel:+381601234567">+381 60 123 4567</a>
+                </div>
+              </div>
+            </div>
+            <div class="contact__detail">
+              <div class="contact__detail-icon">✉️</div>
+              <div>
+                <div class="contact__detail-label">Email</div>
+                <div class="contact__detail-value">
+                  <a href="mailto:info@sanisport.rs">info@sanisport.rs</a>
+                </div>
+              </div>
+            </div>
+            <div class="contact__detail">
+              <div class="contact__detail-icon">🕐</div>
+              <div>
+                <div class="contact__detail-label">Radno vreme</div>
+                <div class="contact__detail-value">Pon – Pet: 09:00 – 21:00<br>Sub: 09:00 – 14:00</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="contact__social">
+            <a href="https://www.instagram.com/sani_skola_sporta/" target="_blank" rel="noopener" class="contact__social-link" id="social-instagram" aria-label="Instagram">📷</a>
+            <a href="#" class="contact__social-link" id="social-facebook" aria-label="Facebook">📘</a>
+            <a href="#" class="contact__social-link" id="social-viber" aria-label="Viber">💬</a>
+          </div>
+        </div>
+
+        <form class="contact__form animate-on-scroll delay-2" id="contact-form">
+          <div class="form__group">
+            <label for="name" class="form__label">Ime i prezime</label>
+            <input type="text" id="name" class="form__input" placeholder="Vaše ime i prezime" required>
+          </div>
+          <div class="form__group">
+            <label for="email" class="form__label">Email adresa</label>
+            <input type="email" id="email" class="form__input" placeholder="vas@email.com" required>
+          </div>
+          <div class="form__group">
+            <label for="phone" class="form__label">Telefon</label>
+            <input type="tel" id="phone" class="form__input" placeholder="+381 ...">
+          </div>
+          <div class="form__group">
+            <label for="message" class="form__label">Poruka</label>
+            <textarea id="message" class="form__textarea" placeholder="Napišite vašu poruku..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn--primary form__submit" id="form-submit">Pošaljite poruku</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== FOOTER ====== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <div class="footer__brand-name">Sani <span>Sport</span></div>
+          <p class="footer__brand-text">
+            Profesionalno treniranje dece i žena u školi sporta i rekreacije „Sani".
+            Bez bola, lagano.
+          </p>
+          <div class="contact__social">
+            <a href="https://www.instagram.com/sani_skola_sporta/" target="_blank" rel="noopener" class="contact__social-link" aria-label="Instagram">📷</a>
+            <a href="#" class="contact__social-link" aria-label="Facebook">📘</a>
+          </div>
+        </div>
+
+        <div>
+          <h4 class="footer__heading">Navigacija</h4>
+          <ul class="footer__links">
+            <li><a href="#hero" class="footer__link">Početna</a></li>
+            <li><a href="#programi" class="footer__link">Programi</a></li>
+            <li><a href="#o-nama" class="footer__link">O nama</a></li>
+            <li><a href="#kontakt" class="footer__link">Kontakt</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer__heading">Programi</h4>
+          <ul class="footer__links">
+            <li><a href="#program-kids" class="footer__link">Dečiji sport</a></li>
+            <li><a href="#program-fitness" class="footer__link">Fitness za žene</a></li>
+            <li><a href="#program-yoga" class="footer__link">Joga</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer__heading">Kontakt</h4>
+          <ul class="footer__links">
+            <li><a href="tel:+381601234567" class="footer__link">+381 60 123 4567</a></li>
+            <li><a href="mailto:info@sanisport.rs" class="footer__link">info@sanisport.rs</a></li>
+            <li><span class="footer__link">Beograd, Srbija</span></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer__bottom">
+        <span>© 2026 Sani Škola Sporta i Rekreacije. Sva prava zadržana.</span>
+        <span>Izrađeno sa ❤️ u Beogradu</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
